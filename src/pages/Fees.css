@@ -1,0 +1,304 @@
+.fees-page {
+  background-color: var(--color-background);
+  padding: var(--spacing-2xl) 0;
+  min-height: calc(100vh - 80px); /* Adjust based on navbar height */
+}
+
+.page-header-simple {
+  text-align: center;
+  margin-bottom: var(--spacing-3xl);
+}
+
+.page-header-simple h2 {
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.page-header-simple p {
+  color: var(--color-text-muted);
+  font-size: 1.125rem;
+}
+
+.page-header-simple .divider {
+  margin: 0 auto var(--spacing-md);
+}
+
+.fees-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-2xl);
+}
+
+@media (min-width: 1024px) {
+  .fees-layout {
+    grid-template-columns: 3fr 2fr;
+    align-items: start;
+  }
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-xl);
+  border-bottom: 2px solid var(--color-border);
+  padding-bottom: var(--spacing-sm);
+}
+
+.panel-icon {
+  color: var(--color-primary);
+}
+
+.panel-header h3 {
+  font-size: 1.5rem;
+  color: var(--color-text-main);
+}
+
+/* Table Styles */
+.fee-structure {
+  padding: var(--spacing-xl);
+  border-radius: var(--border-radius-lg);
+}
+
+.table-responsive {
+  overflow-x: auto;
+  margin-bottom: var(--spacing-lg);
+}
+
+.fee-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.fee-table th, .fee-table td {
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.fee-table th {
+  background-color: rgba(30, 58, 138, 0.05);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.fee-table tr:last-child td {
+  border-bottom: none;
+}
+
+.fee-notes {
+  margin-top: var(--spacing-md);
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.download-btn-wrapper {
+  margin-top: var(--spacing-xl);
+  text-align: center;
+}
+
+/* Payment Section */
+.payment-section {
+  padding: var(--spacing-xl);
+  border-radius: var(--border-radius-lg);
+  background: white; /* Ensure QR code has solid white bg */
+}
+
+.qr-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: var(--spacing-xl);
+  padding: var(--spacing-md);
+  background-color: #f8fafc;
+  border-radius: var(--border-radius-md);
+  border: 1px dashed var(--color-border);
+}
+
+.qr-image {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: var(--spacing-sm);
+  border-radius: var(--border-radius-sm);
+}
+
+.qr-caption {
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.payment-steps {
+  margin-bottom: var(--spacing-xl);
+}
+
+.payment-steps h4 {
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-text-main);
+}
+
+.steps-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.steps-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-sm);
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+.step-icon {
+  color: var(--color-secondary);
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+/* ── Admissions Info Section ── */
+.admissions-info-section {
+  margin-bottom: var(--spacing-2xl);
+  padding: var(--spacing-xl);
+}
+
+.admissions-content {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: var(--spacing-2xl);
+  align-items: start;
+}
+
+.admission-process h3 {
+  margin-bottom: var(--spacing-lg);
+  font-size: 1.5rem;
+  color: var(--color-primary);
+}
+
+.process-steps {
+  display: grid;
+  gap: var(--spacing-md);
+}
+
+.process-step {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+}
+
+.step-number {
+  background: var(--color-primary);
+  color: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.process-step p {
+  color: var(--color-text-main);
+  font-size: 1rem;
+}
+
+.admission-enquiry {
+  height: 100%;
+}
+
+.enquiry-card {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #1e40af 100%);
+  color: white;
+  padding: var(--spacing-xl);
+  border-radius: var(--border-radius-lg);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  box-shadow: var(--shadow-lg);
+}
+
+.enquiry-icon {
+  background: rgba(255, 255, 255, 0.2);
+  padding: var(--spacing-sm);
+  border-radius: var(--border-radius-md);
+  margin-bottom: var(--spacing-sm);
+}
+
+.enquiry-card h4 {
+  color: white;
+  font-size: 1.25rem;
+}
+
+.enquiry-card p {
+  opacity: 0.9;
+  font-size: 0.9rem;
+}
+
+.enquiry-phone {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-secondary);
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.enquiry-phone:hover {
+  transform: scale(1.05);
+  color: var(--color-secondary);
+}
+
+@media (max-width: 768px) {
+  .admissions-content {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+  }
+}
+
+.whatsapp-submission {
+  background-color: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  padding: var(--spacing-md);
+  border-radius: var(--border-radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.whatsapp-box {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.wa-icon {
+  color: #16a34a;
+}
+
+.whatsapp-box h4 {
+  color: #166534;
+  margin-bottom: 2px;
+}
+
+.whatsapp-box p {
+  font-size: 0.875rem;
+  color: #15803d;
+}
+
+.wa-btn {
+  background-color: #16a34a;
+  color: white;
+  width: 100%;
+}
+
+.wa-btn:hover {
+  background-color: #15803d;
+}
